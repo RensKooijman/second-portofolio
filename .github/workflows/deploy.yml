@@ -32,13 +32,13 @@ jobs:
       - name: Build site
         run: npm run build
 
-      - name: Upload to Strato over FTPS
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - name: Upload to Strato over SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
         with:
           server: ${{ secrets.STRATO_FTP_SERVER }}
           username: ${{ secrets.STRATO_FTP_USERNAME }}
           password: ${{ secrets.STRATO_FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          local-dir: dist/
-          server-dir: ${{ secrets.STRATO_FTP_SERVER_DIR }}
+          port: 22
+          local_path: dist/*
+          remote_path: ${{ secrets.STRATO_FTP_SERVER_DIR }}
+          sftp_only: true
