@@ -109,6 +109,7 @@ const projects = [
     description: 'A playful, mobile-friendly interactive Valentine experience with animated styling and a cat-with-flower visual.',
     type: 'Interactive experience / solo project',
     image: '/projects/valentine-catflower.gif',
+    github: 'https://github.com/RensKooijman/Valentines-3Part',
     website: 'http://valentine.rens-kooijman.com/',
     badges: [
       { label: 'HTML5', src: 'https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white' },
