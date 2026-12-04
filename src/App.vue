@@ -399,7 +399,7 @@ function markSkillIconFailed(skill) {
         Hi, I’m Rens.<br />I make the<br /><em aria-hidden="true">{{ animatedHeroWord }}<span class="typing-cursor"></span></em> work.
       </h1>
       <div class="hero-footer">
-        <p class="intro">I’m a web developer who enjoys turning ideas into working experiences, learning new technology, and solving the tricky bit in the middle.</p>
+        <p class="intro">I’m Rens, a web developer and Applied Computer Science student at AVANS. After studying web development at ROC Tilburg, I joined Solvware, where I work on client projects across different industries. I enjoy shaping an idea into a working product, from the interface to the back-end logic, and learning whatever a problem calls for. In 2025, I placed second at my school’s web development expo. Away from the screen, I enjoy gaming, gym training, and have spent years playing basketball.</p>
         <a class="scroll-link" href="#work">See the work <span aria-hidden="true">↓</span></a>
       </div>
     </section>
