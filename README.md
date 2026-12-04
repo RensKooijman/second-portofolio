@@ -1,6 +1,6 @@
-# Second Portfolio
+# Portfolio
 
-A portfolio starter built with Vue 3 and Vite.
+Rens Kooijman’s personal portfolio, built with Vue 3 and Vite.
 
 ## Getting started
 

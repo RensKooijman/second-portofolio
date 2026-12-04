@@ -17,7 +17,7 @@ const projects = [
     description: 'A Laravel project exploring a more personal alternative to IMDb, centered around users and their movie discovery experience.',
     type: 'Personal media platform / full-stack concept / solo project',
     image: '/projects/movie-watcher-logo.png',
-    link: 'https://github.com/RensKooijman/The-movie-watcher',
+    github: 'https://github.com/RensKooijman/The-movie-watcher',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
       { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
@@ -26,11 +26,12 @@ const projects = [
   },
   {
     number: '02 / 09',
-    title: 'Second Portfolio',
+    title: 'Portfolio',
     description: 'This portfolio, rebuilt with Vue 3 and Vite to present my projects, experience, and the technologies I work with.',
     type: 'Personal portfolio / solo project',
     image: '/projects/second-portfolio.svg',
-    link: 'https://github.com/RensKooijman/second-portofolio',
+    github: 'https://github.com/RensKooijman/second-portofolio',
+    website: 'http://rens-kooijman.com/',
     badges: [
       { label: 'Vue.js', src: 'https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white' },
       { label: 'Vite', src: 'https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white' },
@@ -39,11 +40,11 @@ const projects = [
   },
   {
     number: '03 / 09',
-    title: 'Eigen Site',
+    title: 'Old Portfolio',
     description: 'My personal website and first portfolio, built with Laravel and Blade and styled with SCSS.',
     type: 'Personal portfolio / solo project',
     image: '/projects/eigen-site.svg',
-    link: 'https://www.rens-kooijman.com/',
+    website: 'http://oude-website.rens-kooijman.com/',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
       { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
@@ -57,7 +58,7 @@ const projects = [
     description: 'A solo Laravel and Bootstrap project focused on CRUD operations, data management, and responsive attendance tracking.',
     type: 'Attendance web application / solo project',
     image: '/projects/site2.png',
-    link: 'https://github.com/RensKooijman/crud',
+    github: 'https://github.com/RensKooijman/crud',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
       { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
@@ -66,11 +67,12 @@ const projects = [
   },
   {
     number: '05 / 09',
-    title: 'Spaceships',
-    description: 'A working PHP web project built around reusable Spaceship objects and a simple browser-facing entry point.',
+    title: 'Space Boot',
+    description: 'A PHP browser game built around reusable Spaceship objects, now available as Space Boot.',
     type: 'Object-oriented web project / team project',
     image: '/projects/spaceships.png',
-    link: 'https://github.com/RensKooijman/Spaceships',
+    github: 'https://github.com/RensKooijman/Spaceships',
+    website: 'http://space-battle.rens-kooijman.com/',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
     ],
@@ -81,7 +83,7 @@ const projects = [
     description: 'A digital dice application created to sharpen interface design, programming logic, and independent execution.',
     type: 'Browser game / solo project',
     image: '/projects/site3.png',
-    link: 'https://rens-kooijman.com/public/index.php/dice',
+    website: 'https://rens-kooijman.com/public/index.php/dice',
     badges: [
       { label: 'HTML5', src: 'https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white' },
       { label: 'CSS3', src: 'https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white' },
@@ -94,7 +96,7 @@ const projects = [
     description: 'A school team project built in 30 hours: explore and purchase hosting packages with a Spring Boot API behind the experience.',
     type: 'Hosting platform / team project',
     image: '/projects/site.png',
-    link: 'https://krashosting-lite.tobiasvandeven.nl/home/',
+    website: 'https://krashosting-lite.tobiasvandeven.nl/home/',
     badges: [
       { label: 'Java', src: 'https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white' },
       { label: 'Spring Boot', src: 'https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white' },
@@ -107,7 +109,7 @@ const projects = [
     description: 'A playful, mobile-friendly interactive Valentine experience with animated styling and a cat-with-flower visual.',
     type: 'Interactive experience / solo project',
     image: '/projects/valentine-catflower.gif',
-    link: 'http://valentine.rens-kooijman.com/',
+    website: 'http://valentine.rens-kooijman.com/',
     badges: [
       { label: 'HTML5', src: 'https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white' },
       { label: 'CSS3', src: 'https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white' },
@@ -120,7 +122,7 @@ const projects = [
     description: 'A Laravel backend with accounts, words, leaderboards, API-token middleware, and request throttling for a Wordle-style game.',
     type: 'Game backend / team project',
     image: '/projects/site1.png',
-    link: 'https://github.com/RensKooijman/wordle-api',
+    github: 'https://github.com/RensKooijman/wordle-api',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
       { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
@@ -422,7 +424,10 @@ function markSkillIconFailed(skill) {
             <div class="project-badges" aria-label="Technologies used">
               <img v-for="badge in project.badges" :key="badge.label" :src="badge.src" :alt="badge.label" loading="lazy" />
             </div>
-            <a :href="project.link" target="_blank" rel="noreferrer" class="project-link">Visit project <span aria-hidden="true">↗</span></a>
+            <div v-if="project.github || project.website" class="project-links">
+              <a v-if="project.github" :href="project.github" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <span aria-hidden="true">↗</span></a>
+              <a v-if="project.website" :href="project.website" target="_blank" rel="noopener noreferrer" class="project-link">Visit website <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
       </div>
