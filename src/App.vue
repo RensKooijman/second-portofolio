@@ -44,7 +44,7 @@ const projects = [
     description: 'A mobile-first website designed for people who find language challenging, with a focus on making information easier to access.',
     type: 'Language support website / mobile-first',
     image: '/projects/taaltool.svg',
-    website: 'https://taaltool.rens-kooijman.com',
+    website: 'http://taaltool.rens-kooijman.com/',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
       { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
