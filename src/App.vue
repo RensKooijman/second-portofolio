@@ -12,7 +12,7 @@ const quotes = [
 
 const projects = [
   {
-    number: '01 / 09',
+    number: '01 / 10',
     title: 'Movie Watcher',
     description: 'A Laravel project exploring a more personal alternative to IMDb, centered around users and their movie discovery experience.',
     type: 'Personal media platform / full-stack concept / solo project',
@@ -25,7 +25,7 @@ const projects = [
     ],
   },
   {
-    number: '02 / 09',
+    number: '02 / 10',
     title: 'Portfolio',
     description: 'This portfolio, rebuilt with Vue 3 and Vite to present my projects, experience, and the technologies I work with.',
     type: 'Personal portfolio / solo project',
@@ -39,7 +39,33 @@ const projects = [
     ],
   },
   {
-    number: '03 / 09',
+    number: '03 / 10',
+    title: 'Taaltool',
+    description: 'A mobile-first website designed for people who find language challenging, with a focus on making information easier to access.',
+    type: 'Language support website / mobile-first',
+    image: '/projects/taaltool.svg',
+    website: 'https://taaltool.rens-kooijman.com',
+    badges: [
+      { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
+      { label: 'Laravel', src: 'https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
+      { label: 'Blade', src: 'https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white' },
+      { label: 'Livewire', src: 'https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white' },
+    ],
+  },
+  {
+    number: '04 / 10',
+    title: 'Space Boot',
+    description: 'A PHP browser game built around reusable Spaceship objects, now available as Space Boot.',
+    type: 'Object-oriented web project / team project',
+    image: '/projects/spaceships.png',
+    github: 'https://github.com/RensKooijman/Spaceships',
+    website: 'http://space-battle.rens-kooijman.com/',
+    badges: [
+      { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
+    ],
+  },
+  {
+    number: '05 / 10',
     title: 'Old Portfolio',
     description: 'My personal website and first portfolio, built with Laravel and Blade and styled with SCSS.',
     type: 'Personal portfolio / solo project',
@@ -53,7 +79,7 @@ const projects = [
     ],
   },
   {
-    number: '04 / 09',
+    number: '06 / 10',
     title: 'Attendance System',
     description: 'A solo Laravel and Bootstrap project focused on CRUD operations, data management, and responsive attendance tracking.',
     type: 'Attendance web application / solo project',
@@ -66,19 +92,7 @@ const projects = [
     ],
   },
   {
-    number: '05 / 09',
-    title: 'Space Boot',
-    description: 'A PHP browser game built around reusable Spaceship objects, now available as Space Boot.',
-    type: 'Object-oriented web project / team project',
-    image: '/projects/spaceships.png',
-    github: 'https://github.com/RensKooijman/Spaceships',
-    website: 'http://space-battle.rens-kooijman.com/',
-    badges: [
-      { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
-    ],
-  },
-  {
-    number: '06 / 09',
+    number: '07 / 10',
     title: 'Dice',
     description: 'A digital dice application created to sharpen interface design, programming logic, and independent execution.',
     type: 'Browser game / solo project',
@@ -91,7 +105,7 @@ const projects = [
     ],
   },
   {
-    number: '07 / 09',
+    number: '08 / 10',
     title: 'Krashosting',
     description: 'A school team project built in 30 hours: explore and purchase hosting packages with a Spring Boot API behind the experience.',
     type: 'Hosting platform / team project',
@@ -104,7 +118,7 @@ const projects = [
     ],
   },
   {
-    number: '08 / 09',
+    number: '09 / 10',
     title: "Valentine's Proposal",
     description: 'A playful, mobile-friendly interactive Valentine experience with animated styling and a cat-with-flower visual.',
     type: 'Interactive experience / solo project',
@@ -118,7 +132,7 @@ const projects = [
     ],
   },
   {
-    number: '09 / 09',
+    number: '10 / 10',
     title: 'Wordle API',
     description: 'A Laravel backend with accounts, words, leaderboards, API-token middleware, and request throttling for a Wordle-style game.',
     type: 'Game backend / team project',
@@ -422,7 +436,7 @@ function markSkillIconFailed(skill) {
             <p class="project-type">{{ project.type }}</p>
             <h3>{{ project.title }}</h3>
             <p>{{ project.description }}</p>
-            <div class="project-badges" aria-label="Technologies used">
+            <div v-if="project.badges?.length" class="project-badges" aria-label="Technologies used">
               <img v-for="badge in project.badges" :key="badge.label" :src="badge.src" :alt="badge.label" loading="lazy" />
             </div>
             <div v-if="project.github || project.website" class="project-links">
