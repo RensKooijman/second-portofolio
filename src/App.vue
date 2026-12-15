@@ -69,7 +69,8 @@ const projects = [
     title: 'Old Portfolio',
     description: 'My personal website and first portfolio, built with Laravel and Blade and styled with SCSS.',
     type: 'Personal portfolio / solo project',
-    image: '/projects/eigen-site.svg',
+    image: '/projects/old-portfolio.png',
+    github: 'https://github.com/RensKooijman/eigen-site',
     website: 'http://oude-website.rens-kooijman.com/',
     badges: [
       { label: 'PHP', src: 'https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white' },
